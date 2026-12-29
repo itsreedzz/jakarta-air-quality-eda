@@ -26,19 +26,22 @@ This project cleans and analyzes **15 years of daily ISPU (*Indeks Standar Pence
 ## Key Findings
 
 ### 1. Shift in Dominant Critical Pollutant (2010–2024)
-- **Early Period (2010–2020 — O₃ & PM₁₀ Era):** Ground-level **Ozone (O₃)** dominated the vast majority of days as the critical pollutant (peaking around **90–91%** in 2018–2019), followed by **PM₁₀** (prominent in 2010 at **60%** and 2015 at **42%**).
-- **Modern Period (2021–2024 — PM₂.₅ Era):** Once **PM₂.₅** measurements began being recorded routinely on **1 January 2021**, it immediately became Jakarta's primary pollution driver, accounting for **81%–93%** of days each year.
+- **Early Period (2010–2020 — O₃ & PM₁₀ Era):** Ground-level Ozone (O₃) dominated the vast majority of days as the critical pollutant (peaking around **90–91%** in 2018–2019), followed by **PM₁₀** (prominent in 2010 at **60%** and 2015 at **42%**).
+- **Modern Period (2021–2024 — PM₂.₅ Era):** Once **PM₂.₅** measurements began being recorded routinely on **1 January 2021**, it immediately became Jakarta's primary pollution driver, accounting for **81–93%** of days each year.
 
-![Shift in Dominant Critical Pollutant](visuals/nama_file_grafik_polutan.png)
+![Dominant Pollutant per Year](visuals/04_polutan_dominan_per_tahun.png)
 
 ### 2. Worst Daily Monitoring Station by Period (2010–2024)
 - **2010–2014:** More evenly distributed across stations, led by **DKI2 (Kelapa Gading)** at **29.2%**, **DKI4 (Lubang Buaya)** at **25.6%**, and **DKI5 (Kebon Jeruk)** at **20.3%**.
 - **2015–2020:** **DKI1 (Bundaran HI)** (**31.8%**) and **DKI3 (Jagakarsa)** (**28.7%**) accounted for over half of the highest-ISPU days.
 - **2021–2024 (PM₂.₅ Era):** **DKI4 (Lubang Buaya)** surged to dominate **58.7%** of all days as the station with the highest ISPU score, followed by **DKI1 (Bundaran HI)** (**13.0%**), **DKI2 (Kelapa Gading)** (**12.3%**), and **DKI3 (Jagakarsa)** (**12.1%**).
 
-![Shift in Worst Daily Station](visuals/nama_file_grafik_stasiun.png)
+![Worst Station by Period](visuals/05_stasiun_terburuk_periode.png)
 
-> *All 5 generated charts are saved inside the [`visuals/`](visuals/) folder. Update the image links above or add the remaining 3 charts as needed.*
+### 3. Annual Trend, Seasonality & Category Distribution
+- **Annual ISPU Trend:** ![Annual ISPU Trend](visuals/01_tren_tahunan_ispu.png)
+- **Monthly Seasonality:** ![Monthly Seasonality](visuals/02_pola_musiman_bulanan.png)
+- **Category Distribution per Year:** ![Category Distribution per Year](visuals/03_distribusi_kategori_per_tahun.png)
 
 ---
 
